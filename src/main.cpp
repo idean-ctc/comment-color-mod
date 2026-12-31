@@ -66,7 +66,6 @@ protected:
         return true;
     }
 
-    // Updates every control except the one being used
     void apply(ccColor3B color, CCNode* source) {
         if (m_syncing) return;
         m_syncing = true;
@@ -140,7 +139,6 @@ static void tint(CCNode* node, ccColor3B color) {
 
 class $modify(CommentCell) {
     static void onModify(auto& self) {
-        // run after node IDs are assigned
         (void)self.setHookPriorityPost("CommentCell::loadFromComment", Priority::Late);
     }
 

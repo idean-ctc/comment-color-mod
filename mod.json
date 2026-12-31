@@ -1,0 +1,16 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "st34kfries.comment-color",
+    "name": "Comment Color",
+    "version": "v1.0.0",
+    "developer": "st34kfries",
+    "description": "Client-side custom comment text color.",
+    "settings": {
+        "username": {
+            "type": "string",
+            "name": "Username to color",
+            "default": "st34kfries"
+        }
+    }
+}

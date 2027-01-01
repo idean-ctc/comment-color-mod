@@ -149,7 +149,6 @@ class $modify(CommentCell) {
         auto target = string::toLower(Mod::get()->getSettingValue<std::string>("username"));
         auto account = GJAccountManager::get();
         bool match = string::toLower(std::string(comment->m_userName)) == target;
-        // profile posts don't always carry a name, so also check your own account
         if (!match && comment->m_accountID > 0 && comment->m_accountID == account->m_accountID) {
             match = string::toLower(std::string(account->m_username)) == target;
         }
